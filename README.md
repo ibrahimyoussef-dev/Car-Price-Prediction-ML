@@ -1,5 +1,4 @@
-# Car-Price-Prediction-ML
-## Car Price Prediction using Machine Learning
+# Car Price Prediction using Machine Learning
 
 ## Project Overview
 This project focuses on predicting used car prices using Machine Learning regression models.
