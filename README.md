@@ -68,10 +68,11 @@ Models were evaluated using:
 - Google Colab
 
 ## Project Structure
+
 ```text
 Car-Price-Prediction-ML/
 │
-├── Car_Price_Prediction.ipynb
+├── Car_Price_Prediction_ML.ipynb
 └── README.md
 ```
 
